@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Plugin request guide
+    url: https://github.com/HanSolar/artcraft-plugins/blob/main/PLUGIN_REQUESTS.md
+    about: What to include before opening a plug-in request issue

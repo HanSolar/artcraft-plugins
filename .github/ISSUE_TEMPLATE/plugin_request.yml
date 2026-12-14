@@ -1,0 +1,74 @@
+name: Plugin request
+description: Suggest a new plug-in for PhotoCraft, FigCraft, or VectorCraft
+title: "[Plugin request]: "
+labels:
+  - plugin-request
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. Requests help prioritize what the community builds next. There is no guarantee of implementation; others may also pick up your idea and send a pull request.
+
+  - type: dropdown
+    id: host_app
+    attributes:
+      label: Which ArtCraft app?
+      description: Where should this plug-in run?
+      options:
+        - PhotoCraft
+        - FigCraft
+        - VectorCraft
+        - More than one / not sure yet
+    validations:
+      required: true
+
+  - type: input
+    id: plugin_name
+    attributes:
+      label: Working name
+      description: Short name for the plug-in (e.g. "halftone dots", "isometric grid")
+      placeholder: my-cool-filter
+    validations:
+      required: true
+
+  - type: textarea
+    id: what_it_does
+    attributes:
+      label: What should it do?
+      description: One or two paragraphs — the effect, generator, or workflow you want.
+      placeholder: "As a user, I want to…"
+    validations:
+      required: true
+
+  - type: textarea
+    id: use_case
+    attributes:
+      label: Why is it useful?
+      description: Example project, genre, or problem this solves.
+    validations:
+      required: false
+
+  - type: textarea
+    id: parameters
+    attributes:
+      label: Controls you imagine
+      description: Sliders, seeds, colors, presets — anything users should tweak.
+      placeholder: seed, scale, intensity, …
+    validations:
+      required: false
+
+  - type: textarea
+    id: references
+    attributes:
+      label: References
+      description: Links to similar tools, screenshots, or algorithms (optional).
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: contribute
+    attributes:
+      label: Contribution
+      options:
+        - label: I might contribute code or tests for this plug-in myself
+        - label: I am open to helping test a prototype

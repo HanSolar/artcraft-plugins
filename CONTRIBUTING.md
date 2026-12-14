@@ -2,6 +2,10 @@
 
 Thanks for helping improve ArtCraft plugins. This monorepo holds open-source WebAssembly plug-ins for PhotoCraft, FigCraft, and VectorCraft.
 
+## Request a plug-in (no code required)
+
+Ideas belong in GitHub issues, not pull requests. See [PLUGIN_REQUESTS.md](PLUGIN_REQUESTS.md) and use the [**Plugin request**](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml) template.
+
 ## Before you code
 
 1. Read the host ABI for the app you are targeting:

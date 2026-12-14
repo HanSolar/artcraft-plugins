@@ -10,6 +10,7 @@ Whether you use PhotoCraft for image editing, VectorCraft for vector work, or Fi
 | **Technology** | Rust → `wasm32-unknown-unknown` (per host ABI) |
 | **License** | MIT OR Apache-2.0 — [LICENSE-MIT](LICENSE-MIT) · [LICENSE-APACHE](LICENSE-APACHE) |
 | **Contribute** | [CONTRIBUTING.md](CONTRIBUTING.md) · [github.com/HanSolar/artcraft-plugins](https://github.com/HanSolar/artcraft-plugins) |
+| **Request a plug-in** | [PLUGIN_REQUESTS.md](PLUGIN_REQUESTS.md) · [open a request](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml) |
 
 > **Note:** [WorldForge](photoCraft_plugins/worldforge/) was previously published as a standalone repo ([HanSolar/worldforge](https://github.com/HanSolar/worldforge)). This monorepo is the canonical home for ongoing plugin work; the standalone repo may be archived or pointed here later.
 
@@ -32,6 +33,16 @@ Each plug-in lives in its own subdirectory with its own `Cargo.toml`, README, an
 | [`photoCraft_plugins/grid_generator`](photoCraft_plugins/grid_generator) | Grid pattern generator (PhotoCraft wasm) |
 
 PhotoCraft ABI: [plugins.md](https://github.com/storytold/photocraft/blob/main/docs/plugins.md).
+
+## Request a new plug-in
+
+Missing a filter or generator? **Suggest one** — we track ideas as GitHub issues so anyone can discuss, vote with reactions, or implement them.
+
+1. Read [PLUGIN_REQUESTS.md](PLUGIN_REQUESTS.md) (what makes a good request, ABI limits, how priority works).
+2. Search [existing plug-in requests](https://github.com/HanSolar/artcraft-plugins/issues?q=is%3Aissue+label%3Aplugin-request).
+3. **[Open a plug-in request](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml)** with the short form (host app, name, behaviour, optional references).
+
+You can also implement a request yourself and link the issue in your pull request — no need to wait for maintainer approval to start.
 
 ## Support / donations
 
