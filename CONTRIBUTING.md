@@ -35,6 +35,20 @@ Ideas belong in GitHub issues, not pull requests. See [PLUGIN_REQUESTS.md](PLUGI
    - How you tested (commands + result)
    - License note: you agree your contribution is licensed under MIT OR Apache-2.0, same as this repo
 
+## Commit authorship
+
+**Maintainer and copyright holder:** Solo Indie.
+
+- Do **not** add `Co-authored-by:` lines for AI tools (Cursor, Grok, `cursoragent@cursor.com`, or similar) — assistants are tools, not co-authors of this project.
+- Commit messages should describe the change only; legal attribution stays **Solo Indie** in licenses and plug-in manifests unless the maintainer states otherwise.
+
+## Commit authorship
+
+**Maintainer and copyright holder:** Solo Indie.
+
+- Do **not** add `Co-authored-by:` lines for AI tools (Cursor, Grok, `cursoragent@cursor.com`, or similar) — assistants are tools, not co-authors of this project.
+- Commit messages should describe the change only; legal attribution stays **Solo Indie** in licenses and plug-in manifests unless the maintainer states otherwise.
+
 ## Code style
 
 - Descriptive names; keep plug-in logic testable and deterministic.
