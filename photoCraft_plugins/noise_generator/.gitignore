@@ -1,0 +1,8 @@
+/target/
+/out/
+*.wasm
+!fixtures/**/*.wasm
+.DS_Store
+Thumbs.db
+.env
+.env.*

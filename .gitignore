@@ -1,0 +1,30 @@
+# Local agent / Cursor guidance (copied from Chess Latte patterns).
+# Not part of the open-source plugin trees — keep these on the machine only.
+.cursor/
+**/.cursor/
+.agent_local/
+AGENTS.md
+**/AGENTS.md
+AGENTS_*.bak
+**/AGENTS_*.bak
+.file-history/
+
+# Tool / scratch
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Rust / wasm build artefacts if someone builds from the umbrella folder
+**/target/
+**/out/
+**/*.wasm
+!**/fixtures/**/*.wasm
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json

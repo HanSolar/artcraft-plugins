@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  photocraft-rust:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        crate:
+          - photoCraft_plugins/noise_generator
+          - photoCraft_plugins/grid_generator
+          - photoCraft_plugins/worldforge
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Add wasm target
+        run: rustup target add wasm32-unknown-unknown
+      - name: Test
+        working-directory: ${{ matrix.crate }}
+        run: cargo test --locked
+      - name: Build wasm release
+        working-directory: ${{ matrix.crate }}
+        run: cargo build --release --target wasm32-unknown-unknown --locked

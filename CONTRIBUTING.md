@@ -1,0 +1,42 @@
+# Contributing
+
+Thanks for helping improve ArtCraft plugins. This monorepo holds open-source WebAssembly plug-ins for PhotoCraft, FigCraft, and VectorCraft.
+
+## Before you code
+
+1. Read the host ABI for the app you are targeting:
+   - [PhotoCraft plugins.md](https://github.com/storytold/photocraft/blob/main/docs/plugins.md)
+   - [VectorCraft plugins.md](https://github.com/storytold/vectorcraft/blob/main/docs/plugins.md)
+2. PhotoCraft plug-ins must be `wasm32-unknown-unknown` with **no host imports**, deterministic output, and in-place `f32` sample processing unless the upstream ABI changes.
+3. Prefer a new subdirectory under `photoCraft_plugins/`, `figCraft_plugins/`, or `vectorCraft_plugins/` with its own `Cargo.toml`, `README.md`, and build instructions.
+
+## Development workflow
+
+1. Fork [HanSolar/artcraft-plugins](https://github.com/HanSolar/artcraft-plugins) on GitHub.
+2. Create a branch from `main` (`feature/my-plugin-name` or `fix/issue-description`).
+3. Build and test locally (see each plug-in README). Typical PhotoCraft flow:
+
+   ```bash
+   cd photoCraft_plugins/noise_generator
+   rustup target add wasm32-unknown-unknown
+   cargo test
+   cargo build --release --target wasm32-unknown-unknown
+   ```
+
+4. Open a pull request against `main` with:
+   - What changed and which host app it targets
+   - How you tested (commands + result)
+   - License note: you agree your contribution is licensed under MIT OR Apache-2.0, same as this repo
+
+## Code style
+
+- Descriptive names; keep plug-in logic testable and deterministic.
+- Do not commit build artefacts (`target/`, `*.wasm` except checked-in fixtures), secrets, or local-only agent files (`.cursor/`, `AGENTS.md`).
+
+## Questions
+
+Open a [GitHub Discussion](https://github.com/HanSolar/artcraft-plugins/discussions) or an issue if you are unsure about ABI fit or scope before a large change.
+
+## Optional donations
+
+Code contributions are the main way to help. If you also want to tip the maintainer, see the **Support / donations** section in [README.md](README.md) (PayPal). Donations are never required for use or redistribution under the project license.

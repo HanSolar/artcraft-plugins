@@ -1,0 +1,28 @@
+[package]
+name = "noise-generator"
+description = "Simple seeded value-noise filter for PhotoCraft (ABI v1)."
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT OR Apache-2.0"
+authors = ["JC Kirsten"]
+publish = false
+
+[lib]
+name = "noise_generator"
+crate-type = ["cdylib", "rlib"]
+
+[profile.release]
+opt-level = "s"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[dev-dependencies]
+serde_json = "1"
+wasmi = "0.46.0"
+
+[[test]]
+name = "plugin_host"
+path = "tests/plugin_host.rs"
