@@ -1,5 +1,5 @@
 name: Plugin request
-description: Suggest a new plug-in for PhotoCraft, FigCraft, or VectorCraft
+description: Suggest a new plug-in for any ArtCraft host app
 title: "[Plugin request]: "
 labels:
   - plugin-request
@@ -16,9 +16,23 @@ body:
       description: Where should this plug-in run?
       options:
         - PhotoCraft
-        - FigCraft
         - VectorCraft
-        - More than one / not sure yet
+        - FigCraft
+        - EffectCraft
+        - AniCraft
+        - FilmCraft
+        - LightCraft
+        - DesignCraft
+        - WordCraft
+        - PdfCraft
+        - SoundCraft
+        - LoopCraft
+        - TextureCraft
+        - MaterialCraft
+        - CADCraft
+        - GridCraft
+        - DeckCraft
+        - Other ArtCraft app / not sure yet
     validations:
       required: true
 

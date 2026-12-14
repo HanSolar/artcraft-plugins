@@ -2,11 +2,11 @@
 
 **Build, share, and improve plug-ins for the ArtCraft apps** — a family of creative tools in the Storytold craft suite. This repository is a home for **free, open-source** extensions: small WebAssembly modules that add filters, generators, and effects inside each app’s plug-in system.
 
-Whether you use PhotoCraft for image editing, VectorCraft for vector work, or FigCraft for figure/diagram workflows, you can find reference plug-ins here, learn from their source, and ship your own. Everything is meant to be **forked, studied, and contributed back** — pull requests and new plug-in folders are welcome.
+Plug-ins are planned for the whole **[ArtCraft](https://github.com/storytold/artcraft)** craft suite (PhotoCraft, **VectorCraft** vector illustration, FigCraft, EffectCraft, FilmCraft, and the other Craft apps). Today **PhotoCraft** ships first-party examples here; other host folders are **Coming soon** — see the [full host list](ARTCRAFT_HOST_APPS.md) and **[request](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml)** what you want built next.
 
 | | |
 |---|---|
-| **Host apps** | PhotoCraft · FigCraft · VectorCraft |
+| **Host apps** | [ARTCRAFT_HOST_APPS.md](ARTCRAFT_HOST_APPS.md) — all Craft apps + roadmap |
 | **Technology** | Rust → `wasm32-unknown-unknown` (per host ABI) |
 | **License** | MIT OR Apache-2.0 — [LICENSE-MIT](LICENSE-MIT) · [LICENSE-APACHE](LICENSE-APACHE) |
 | **Contribute** | [CONTRIBUTING.md](CONTRIBUTING.md) · [github.com/HanSolar/artcraft-plugins](https://github.com/HanSolar/artcraft-plugins) |
@@ -15,15 +15,18 @@ Whether you use PhotoCraft for image editing, VectorCraft for vector work, or Fi
 
 > **Note:** [WorldForge](photoCraft_plugins/worldforge/) was previously published as a standalone repo ([HanSolar/worldforge](https://github.com/HanSolar/worldforge)). This monorepo is the canonical home for ongoing plugin work; the standalone repo may be archived or pointed here later.
 
-## Layout
+## All ArtCraft host apps
 
-| Folder | Host app |
-|--------|----------|
-| [`photoCraft_plugins/`](photoCraft_plugins/) | [PhotoCraft](https://github.com/storytold/photocraft) |
-| [`figCraft_plugins/`](figCraft_plugins/) | FigCraft |
-| [`vectorCraft_plugins/`](vectorCraft_plugins/) | [VectorCraft](https://github.com/storytold/vectorcraft) |
+We intend to ship plug-ins for **every** Craft app over time. Status, upstream links, and repo folders:
 
-Each plug-in lives in its own subdirectory with its own `Cargo.toml`, README, and build steps.
+| Status | Apps |
+|--------|------|
+| **Available** | [PhotoCraft](photoCraft_plugins/) — plug-ins listed below |
+| **Coming soon** | [VectorCraft](vectorCraft_plugins/), [FigCraft](figCraft_plugins/), [EffectCraft](effectCraft_plugins/), [AniCraft](aniCraft_plugins/), [FilmCraft](filmCraft_plugins/), [LightCraft](lightCraft_plugins/), [DesignCraft](designCraft_plugins/), [WordCraft](wordCraft_plugins/), [PdfCraft](pdfCraft_plugins/), [SoundCraft](soundCraft_plugins/), [LoopCraft](loopCraft_plugins/), [TextureCraft](textureCraft_plugins/), [MaterialCraft](materialCraft_plugins/), [CADCraft](cadCraft_plugins/), [GridCraft](gridCraft_plugins/), [DeckCraft](deckCraft_plugins/) |
+
+Full table: **[ARTCRAFT_HOST_APPS.md](ARTCRAFT_HOST_APPS.md)**. Missing something? **[Request a plug-in](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml)** for any host.
+
+Each shipped plug-in lives in its host folder with its own `Cargo.toml`, README, and build steps.
 
 ## PhotoCraft plug-ins
 
@@ -33,7 +36,19 @@ Each plug-in lives in its own subdirectory with its own `Cargo.toml`, README, an
 | [`photoCraft_plugins/noise_generator`](photoCraft_plugins/noise_generator) | Simple seeded noise filter |
 | [`photoCraft_plugins/grid_generator`](photoCraft_plugins/grid_generator) | Grid pattern generator (PhotoCraft wasm) |
 
-**Install:** build a plug-in’s `.wasm` (see its README), then follow [INSTALL_PLUGINS.md](INSTALL_PLUGINS.md) for PhotoCraft, VectorCraft, or FigCraft menus and `plugin.*` commands. **ABI reference:** [PhotoCraft plugins.md](https://github.com/storytold/photocraft/blob/main/docs/plugins.md) (pixel filters), [VectorCraft plugins.md](https://github.com/storytold/vectorcraft/blob/main/docs/plugins.md), [FigCraft plugins.md](https://github.com/storytold/figcraft/blob/main/docs/plugins.md).
+**Install:** [INSTALL_PLUGINS.md](INSTALL_PLUGINS.md) · **ABI:** [PhotoCraft plugins.md](https://github.com/storytold/photocraft/blob/main/docs/plugins.md).
+
+## VectorCraft plug-ins
+
+**Coming soon.** Vector illustration and object filters — folder: [`vectorCraft_plugins/`](vectorCraft_plugins/). Upstream ABI: [VectorCraft plugins.md](https://github.com/storytold/vectorcraft/blob/main/docs/plugins.md). **[Request a VectorCraft plug-in](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml)**.
+
+## FigCraft plug-ins
+
+**Coming soon.** UI design and prototyping — [`figCraft_plugins/`](figCraft_plugins/). [FigCraft plugins.md](https://github.com/storytold/figcraft/blob/main/docs/plugins.md). **[Request a FigCraft plug-in](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml)**.
+
+## Other Craft apps (Coming soon)
+
+EffectCraft, AniCraft, FilmCraft, LightCraft, DesignCraft, WordCraft, PdfCraft, SoundCraft, LoopCraft, TextureCraft, MaterialCraft, CADCraft, GridCraft, and DeckCraft each have a reserved `{app}Craft_plugins/` folder with a short README. No modules here yet — **[open a plug-in request](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml)** to prioritise a host or idea. See [ARTCRAFT_HOST_APPS.md](ARTCRAFT_HOST_APPS.md).
 
 ## Request a new plug-in
 

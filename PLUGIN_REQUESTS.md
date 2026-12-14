@@ -1,6 +1,6 @@
 # Request a new plug-in
 
-You can ask for new **ArtCraft** plug-ins here — filters, generators, and effects for **PhotoCraft**, **FigCraft**, or **VectorCraft**.
+You can ask for new **ArtCraft** plug-ins here — for **any** Craft host app (PhotoCraft, VectorCraft, FigCraft, EffectCraft, FilmCraft, SoundCraft, …). See [ARTCRAFT_HOST_APPS.md](ARTCRAFT_HOST_APPS.md) for the full list and what ships today vs **Coming soon**.
 
 ## How to submit
 

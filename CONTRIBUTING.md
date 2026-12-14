@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for helping improve ArtCraft plugins. This monorepo holds open-source WebAssembly plug-ins for PhotoCraft, FigCraft, and VectorCraft.
+Thanks for helping improve ArtCraft plugins. This monorepo holds open-source WebAssembly plug-ins for the [ArtCraft craft suite](https://github.com/storytold/artcraft) — all host apps over time ([ARTCRAFT_HOST_APPS.md](ARTCRAFT_HOST_APPS.md)).
 
 ## Request a plug-in (no code required)
 
@@ -12,9 +12,10 @@ Ideas belong in GitHub issues, not pull requests. See [PLUGIN_REQUESTS.md](PLUGI
    - [PhotoCraft plugins.md](https://github.com/storytold/photocraft/blob/main/docs/plugins.md)
    - [VectorCraft plugins.md](https://github.com/storytold/vectorcraft/blob/main/docs/plugins.md)
    - [FigCraft plugins.md](https://github.com/storytold/figcraft/blob/main/docs/plugins.md)
-   - End-user install summary: [INSTALL_PLUGINS.md](INSTALL_PLUGINS.md)
+   - [EffectCraft plugins.md](https://github.com/storytold/effectcraft/blob/main/docs/plugins.md) · [AniCraft plugins.md](https://github.com/storytold/anicraft/blob/main/docs/plugins.md)
+   - End-user install summary: [INSTALL_PLUGINS.md](INSTALL_PLUGINS.md) · host roadmap: [ARTCRAFT_HOST_APPS.md](ARTCRAFT_HOST_APPS.md)
 2. PhotoCraft plug-ins must be `wasm32-unknown-unknown` with **no host imports**, deterministic output, and in-place `f32` sample processing unless the upstream ABI changes.
-3. Prefer a new subdirectory under `photoCraft_plugins/`, `figCraft_plugins/`, or `vectorCraft_plugins/` with its own `Cargo.toml`, `README.md`, and build instructions.
+3. Prefer a new subdirectory under the matching `{app}Craft_plugins/` folder with its own `Cargo.toml`, `README.md`, and build instructions.
 
 ## Development workflow
 

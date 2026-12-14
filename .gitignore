@@ -9,7 +9,11 @@ AGENTS_*.bak
 **/AGENTS_*.bak
 .file-history/
 
+# Stray empty nested git dir (local accident — do not publish)
+bea8bea5f676ab2bf76fa822b82f50b66653c098/
+
 # Tool / scratch
+.vscode/
 .DS_Store
 Thumbs.db
 *.tmp

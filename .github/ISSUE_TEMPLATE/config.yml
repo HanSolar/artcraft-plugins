@@ -6,3 +6,6 @@ contact_links:
   - name: Install plug-ins in ArtCraft apps
     url: https://github.com/HanSolar/artcraft-plugins/blob/main/INSTALL_PLUGINS.md
     about: Links to PhotoCraft, VectorCraft, and FigCraft official install docs
+  - name: All ArtCraft host apps
+    url: https://github.com/HanSolar/artcraft-plugins/blob/main/ARTCRAFT_HOST_APPS.md
+    about: Roadmap — which Craft apps have plug-ins here vs Coming soon

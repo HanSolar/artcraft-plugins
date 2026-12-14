@@ -7,6 +7,10 @@ Plug-ins from this repo are **WebAssembly** (`.wasm`) modules. Each host app doc
 | **PhotoCraft** | [storytold/photocraft — `docs/plugins.md`](https://github.com/storytold/photocraft/blob/main/docs/plugins.md) |
 | **VectorCraft** | [storytold/vectorcraft — `docs/plugins.md`](https://github.com/storytold/vectorcraft/blob/main/docs/plugins.md) |
 | **FigCraft** | [storytold/figcraft — `docs/plugins.md`](https://github.com/storytold/figcraft/blob/main/docs/plugins.md) |
+| **EffectCraft** | [storytold/effectcraft — `docs/plugins.md`](https://github.com/storytold/effectcraft/blob/main/docs/plugins.md) |
+| **AniCraft** | [storytold/anicraft — `docs/plugins.md`](https://github.com/storytold/anicraft/blob/main/docs/plugins.md) |
+
+More Craft apps (FilmCraft, SoundCraft, …) are listed in [ARTCRAFT_HOST_APPS.md](ARTCRAFT_HOST_APPS.md). This repo does not ship plug-ins for them **yet**; install docs will be added here when modules land. **[Request a plug-in](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml)** for any host.
 
 Build steps for a specific plug-in are always in that plug-in’s **README** (for example [`photoCraft_plugins/noise_generator/README.md`](photoCraft_plugins/noise_generator/README.md)).
 
