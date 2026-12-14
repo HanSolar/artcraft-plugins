@@ -22,7 +22,7 @@ We intend to ship plug-ins for **every** Craft app over time. Status, upstream l
 | Status | Apps |
 |--------|------|
 | **Available** | [PhotoCraft](photoCraft_plugins/) — plug-ins listed below |
-| **Coming soon** | [VectorCraft](vectorCraft_plugins/), [FigCraft](figCraft_plugins/), [EffectCraft](effectCraft_plugins/), [AniCraft](aniCraft_plugins/), [FilmCraft](filmCraft_plugins/), [LightCraft](lightCraft_plugins/), [DesignCraft](designCraft_plugins/), [WordCraft](wordCraft_plugins/), [PdfCraft](pdfCraft_plugins/), [SoundCraft](soundCraft_plugins/), [LoopCraft](loopCraft_plugins/), [TextureCraft](textureCraft_plugins/), [MaterialCraft](materialCraft_plugins/), [CADCraft](cadCraft_plugins/), [GridCraft](gridCraft_plugins/), [DeckCraft](deckCraft_plugins/) |
+| **Coming soon** | [VectorCraft](vectorCraft_plugins/), [FigCraft](figCraft_plugins/), [EffectCraft](effectCraft_plugins/), [AniCraft](aniCraft_plugins/), [FilmCraft](filmCraft_plugins/), [LightCraft](lightCraft_plugins/), [DesignCraft](designCraft_plugins/), [WordCraft](wordCraft_plugins/), [PdfCraft](pdfCraft_plugins/), [SoundCraft](soundCraft_plugins/), [LoopCraft](loopCraft_plugins/), [TextureCraft](textureCraft_plugins/), [MaterialCraft](materialCraft_plugins/), [CADCraft](cadCraft_plugins/), [GridCraft](gridCraft_plugins/), [DeckCraft](deckCraft_plugins/), [NoteCraft](noteCraft_plugins/) (community) |
 
 Full table: **[ARTCRAFT_HOST_APPS.md](ARTCRAFT_HOST_APPS.md)**. Missing something? **[Request a plug-in](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml)** for any host.
 
@@ -48,7 +48,7 @@ Each shipped plug-in lives in its host folder with its own `Cargo.toml`, README,
 
 ## Other Craft apps (Coming soon)
 
-EffectCraft, AniCraft, FilmCraft, LightCraft, DesignCraft, WordCraft, PdfCraft, SoundCraft, LoopCraft, TextureCraft, MaterialCraft, CADCraft, GridCraft, and DeckCraft each have a reserved `{app}Craft_plugins/` folder with a short README. No modules here yet — **[open a plug-in request](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml)** to prioritise a host or idea. See [ARTCRAFT_HOST_APPS.md](ARTCRAFT_HOST_APPS.md).
+EffectCraft, AniCraft, FilmCraft, LightCraft, DesignCraft, WordCraft, PdfCraft, SoundCraft, LoopCraft, TextureCraft, MaterialCraft, CADCraft, GridCraft, DeckCraft, and **NoteCraft** each have a reserved `{app}Craft_plugins/` folder with a short README (NoteCraft is a [community app](https://github.com/AlienTechSoftware/notecraft) in the ArtCraft Launcher catalog). No modules here yet — **[open a plug-in request](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml)** to prioritise a host or idea. See [ARTCRAFT_HOST_APPS.md](ARTCRAFT_HOST_APPS.md).
 
 ## Request a new plug-in
 

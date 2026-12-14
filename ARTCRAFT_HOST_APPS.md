@@ -21,6 +21,9 @@ The [ArtCraft](https://github.com/storytold/artcraft) craft suite is a family of
 | **CADCraft** | [cadcraft](https://github.com/storytold/cadcraft) | [`cadCraft_plugins/`](cadCraft_plugins/) | — | **Coming soon** |
 | **GridCraft** | [gridcraft](https://github.com/storytold/gridcraft) | [`gridCraft_plugins/`](gridCraft_plugins/) | — | **Coming soon** |
 | **DeckCraft** | [deckcraft](https://github.com/storytold/deckcraft) | [`deckCraft_plugins/`](deckCraft_plugins/) | — | **Coming soon** |
+| **NoteCraft** | [AlienTechSoftware/notecraft](https://github.com/AlienTechSoftware/notecraft) *(community)* | [`noteCraft_plugins/`](noteCraft_plugins/) | — | **Coming soon** |
+
+Community apps (NoteCraft, MailCraft, SolidCraft, …) are distributed through the Craft suite but live in their own GitHub orgs — same **Coming soon** / request flow as Storytold hosts.
 
 **Want a plug-in for an app that is still “Coming soon”?** Open a [plug-in request](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml) — requests help decide what to build next.
 
