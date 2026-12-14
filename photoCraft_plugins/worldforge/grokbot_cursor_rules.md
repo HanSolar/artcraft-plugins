@@ -1,6 +1,6 @@
 # Grok bot — hard rules (`worldforge`)
 
-(c) 2026 Solo Indie. All rights reserved.
+(c) 2026 SoloIndie. All rights reserved.
 
 **Audience:** Grok / content bots helping on WorldForge via the Grokbot app.  
 **Read this first**, then any queued task file the human names.
