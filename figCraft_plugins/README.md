@@ -2,4 +2,4 @@
 
 Placeholder for FigCraft WebAssembly plug-ins.
 
-Upstream plugin docs: see the FigCraft / storytold craft suite repositories when starting a plug-in here.
+**ABI:** [FigCraft plugins.md](https://github.com/storytold/figcraft/blob/main/docs/plugins.md) · **Install:** [INSTALL_PLUGINS.md](../INSTALL_PLUGINS.md#figcraft).

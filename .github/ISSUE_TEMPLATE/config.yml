@@ -3,3 +3,6 @@ contact_links:
   - name: Plugin request guide
     url: https://github.com/HanSolar/artcraft-plugins/blob/main/PLUGIN_REQUESTS.md
     about: What to include before opening a plug-in request issue
+  - name: Install plug-ins in ArtCraft apps
+    url: https://github.com/HanSolar/artcraft-plugins/blob/main/INSTALL_PLUGINS.md
+    about: Links to PhotoCraft, VectorCraft, and FigCraft official install docs

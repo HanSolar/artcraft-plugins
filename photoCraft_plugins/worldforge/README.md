@@ -31,3 +31,4 @@ platforms, and `mix64` is the single mixing function used everywhere, so
 - [`docs/architecture.md`](docs/architecture.md) — how the pipeline stages fit together
 - [`AGENTS.md`](AGENTS.md) — agent / architecture rules for this repo
 - PhotoCraft plug-in ABI (upstream): https://github.com/storytold/photocraft/blob/main/docs/plugins.md
+- Install in PhotoCraft: [INSTALL_PLUGINS.md](../../INSTALL_PLUGINS.md#photocraft) (build `worldforge-photocraft` wasm, then `plugin.install` / **Filter › Plug-ins › Install Plug-in…**)

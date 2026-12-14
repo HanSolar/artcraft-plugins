@@ -11,6 +11,7 @@ Whether you use PhotoCraft for image editing, VectorCraft for vector work, or Fi
 | **License** | MIT OR Apache-2.0 — [LICENSE-MIT](LICENSE-MIT) · [LICENSE-APACHE](LICENSE-APACHE) |
 | **Contribute** | [CONTRIBUTING.md](CONTRIBUTING.md) · [github.com/HanSolar/artcraft-plugins](https://github.com/HanSolar/artcraft-plugins) |
 | **Request a plug-in** | [PLUGIN_REQUESTS.md](PLUGIN_REQUESTS.md) · [open a request](https://github.com/HanSolar/artcraft-plugins/issues/new?template=plugin_request.yml) |
+| **Install in an app** | [INSTALL_PLUGINS.md](INSTALL_PLUGINS.md) · official [PhotoCraft](https://github.com/storytold/photocraft/blob/main/docs/plugins.md) / [VectorCraft](https://github.com/storytold/vectorcraft/blob/main/docs/plugins.md) / [FigCraft](https://github.com/storytold/figcraft/blob/main/docs/plugins.md) docs |
 
 > **Note:** [WorldForge](photoCraft_plugins/worldforge/) was previously published as a standalone repo ([HanSolar/worldforge](https://github.com/HanSolar/worldforge)). This monorepo is the canonical home for ongoing plugin work; the standalone repo may be archived or pointed here later.
 
@@ -32,7 +33,7 @@ Each plug-in lives in its own subdirectory with its own `Cargo.toml`, README, an
 | [`photoCraft_plugins/noise_generator`](photoCraft_plugins/noise_generator) | Simple seeded noise filter |
 | [`photoCraft_plugins/grid_generator`](photoCraft_plugins/grid_generator) | Grid pattern generator (PhotoCraft wasm) |
 
-PhotoCraft ABI: [plugins.md](https://github.com/storytold/photocraft/blob/main/docs/plugins.md).
+**Install:** build a plug-in’s `.wasm` (see its README), then follow [INSTALL_PLUGINS.md](INSTALL_PLUGINS.md) for PhotoCraft, VectorCraft, or FigCraft menus and `plugin.*` commands. **ABI reference:** [PhotoCraft plugins.md](https://github.com/storytold/photocraft/blob/main/docs/plugins.md) (pixel filters), [VectorCraft plugins.md](https://github.com/storytold/vectorcraft/blob/main/docs/plugins.md), [FigCraft plugins.md](https://github.com/storytold/figcraft/blob/main/docs/plugins.md).
 
 ## Request a new plug-in
 

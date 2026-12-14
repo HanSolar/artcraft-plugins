@@ -30,13 +30,15 @@ Artefact: `target/wasm32-unknown-unknown/release/noise_generator.wasm`
 
 ## Install in PhotoCraft
 
+See [INSTALL_PLUGINS.md](../../INSTALL_PLUGINS.md#photocraft) and the official [Using plug-ins](https://github.com/storytold/photocraft/blob/main/docs/plugins.md#using-plug-ins) section.
+
 ```text
 plugin.install {"path":".../noise_generator.wasm"}
 plugin.run {"id":"org.artcraft.noise_generator","params":{"seed":42,"scale":32}}
 ```
 
-Or use **Filter › Plug-ins › Install Plug-in…**.
+Or **Filter › Plug-ins › Install Plug-in…**.
 
 ## Contract
 
-https://github.com/storytold/photocraft/blob/main/docs/plugins.md
+[PhotoCraft plugins.md](https://github.com/storytold/photocraft/blob/main/docs/plugins.md)

@@ -11,6 +11,8 @@ Ideas belong in GitHub issues, not pull requests. See [PLUGIN_REQUESTS.md](PLUGI
 1. Read the host ABI for the app you are targeting:
    - [PhotoCraft plugins.md](https://github.com/storytold/photocraft/blob/main/docs/plugins.md)
    - [VectorCraft plugins.md](https://github.com/storytold/vectorcraft/blob/main/docs/plugins.md)
+   - [FigCraft plugins.md](https://github.com/storytold/figcraft/blob/main/docs/plugins.md)
+   - End-user install summary: [INSTALL_PLUGINS.md](INSTALL_PLUGINS.md)
 2. PhotoCraft plug-ins must be `wasm32-unknown-unknown` with **no host imports**, deterministic output, and in-place `f32` sample processing unless the upstream ABI changes.
 3. Prefer a new subdirectory under `photoCraft_plugins/`, `figCraft_plugins/`, or `vectorCraft_plugins/` with its own `Cargo.toml`, `README.md`, and build instructions.
 
