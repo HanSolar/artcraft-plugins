@@ -71,3 +71,5 @@ If you would like to **optionally** support continued work with a one-time tip:
 | **PayPal** | [paypal.me/soloindie](https://www.paypal.me/soloindie) |
 
 Donations are voluntary, not required to use, fork, or redistribute this software.
+
+**Maintainer:** Solo Indie ([paypal.me/soloindie](https://www.paypal.me/soloindie))

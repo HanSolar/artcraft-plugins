@@ -17,7 +17,7 @@ pub const MANIFEST: &str = r#"{
   "name": "Noise Generator",
   "version": "0.1.0",
   "kind": "filter",
-  "author": "ArtCraft Plugins",
+  "author": "Solo Indie",
   "description": "Seeded value-noise / fBm fill. Simple, band-safe, deterministic.",
   "params": {
     "seed":    {"type": "int",    "min": 0, "max": 2147483647, "default": 42},
