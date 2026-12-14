@@ -37,17 +37,11 @@ Ideas belong in GitHub issues, not pull requests. See [PLUGIN_REQUESTS.md](PLUGI
 
 ## Commit authorship
 
-**Maintainer and copyright holder:** Solo Indie.
+**Maintainer and copyright holder:** SoloIndie ([@HanSolar](https://github.com/HanSolar)).
 
 - Do **not** add `Co-authored-by:` lines for AI tools (Cursor, Grok, `cursoragent@cursor.com`, or similar) — assistants are tools, not co-authors of this project.
-- Commit messages should describe the change only; legal attribution stays **Solo Indie** in licenses and plug-in manifests unless the maintainer states otherwise.
-
-## Commit authorship
-
-**Maintainer and copyright holder:** Solo Indie.
-
-- Do **not** add `Co-authored-by:` lines for AI tools (Cursor, Grok, `cursoragent@cursor.com`, or similar) — assistants are tools, not co-authors of this project.
-- Commit messages should describe the change only; legal attribution stays **Solo Indie** in licenses and plug-in manifests unless the maintainer states otherwise.
+- Commit messages should describe the change only; legal attribution stays **SoloIndie** in licenses and plug-in manifests unless the maintainer states otherwise.
+- Git author for this repo: `SoloIndie <HanSolar@users.noreply.github.com>` so GitHub links commits to @HanSolar.
 
 ## Code style
 

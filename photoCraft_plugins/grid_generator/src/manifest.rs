@@ -43,7 +43,7 @@ pub const MANIFEST: &str = r#"{
   "name": "Grid Generator",
   "version": "0.1.0",
   "kind": "filter",
-  "author": "Solo Indie",
+  "author": "SoloIndie",
   "description": "Step 1: fixed 10px-by-10px black grid overlay.",
   "params": {},
   "overlap": 0,

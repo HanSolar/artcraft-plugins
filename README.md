@@ -72,4 +72,4 @@ If you would like to **optionally** support continued work with a one-time tip:
 
 Donations are voluntary, not required to use, fork, or redistribute this software.
 
-**Maintainer:** Solo Indie ([paypal.me/soloindie](https://www.paypal.me/soloindie))
+**Maintainer:** [SoloIndie](https://github.com/HanSolar) ([paypal.me/soloindie](https://www.paypal.me/soloindie))
